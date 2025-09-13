@@ -1,0 +1,29 @@
+__pycache__
+*.py[cod]
+*.pyo
+*.pyd
+^.so
+
+.venv/
+venv/
+ENV/
+env/
+
+build/
+develops-eggs/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+
+db.sqlite3
+staticfiles/
+media/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# IDEs and editors
+.DS_Store
+Thumbs.db
